@@ -1,71 +1,49 @@
-![Gabriel de Almeida Castro — Desenvolvedor Full Stack](assets/capa-pt.gif)
+<p><img src="ga-b-conexoes-pt.gif" width="100%" alt="Gabriel Almeida — Desenvolvedor Full Stack"></p>
 
-[English](README.en.md) · [Como trabalho](#como-trabalho-com-a-equipe) · [Casos completos](casos.md) · [E-mail](mailto:dev.gabrieldealmeida@gmail.com)
+Lidero uma equipe de desenvolvimento de produtos SaaS. Antes de escolher a tecnologia, observo como o cliente trabalha e identifico o que podemos simplificar ou automatizar.
 
-Sou **Gabriel de Almeida Castro**, desenvolvedor full stack e líder técnico. Crio sistemas para simplificar o atendimento e a gestão de empresas.
+[Projetos](#projetos) · [Como trabalho](#como-trabalho) · [Contato](#contato) · [English](https://github.com/xArycBR/xArycBR/blob/HEAD/README.en.md)
 
-Antes de escolher a tecnologia, observo a rotina. Onde a pessoa digita a mesma informação de novo? Onde fica esperando uma resposta? Quando precisa sair de uma ferramenta para terminar a tarefa em outra?
+## Projetos
 
-Levo essas perguntas para a equipe. Definimos o que automatizar, quais serviços precisam trocar dados e em que momento a pessoa deve poder conferir ou corrigir uma informação.
+### <img src="ga-b-oraculo-crm.png" alt="" width="48" align="middle">  Oráculo CRM
 
-## Projetos desenvolvidos para a Impacto Relâmpago
+CRM para equipes de atendimento e vendas. Reúne WhatsApp, ligações com IA, funil comercial e agenda. Parceiros podem oferecer o sistema com a própria marca.
 
-### Atlas Gestão Ótica
+Trabalhei nas automações com n8n e nas integrações. Nas ligações, ajustei o ritmo e a entonação da voz da IA.
 
-![Óculos, ordem de serviço e calendário, referências ao acompanhamento do pedido.](assets/atlas-otica.png)
+*Em produção* · [Oráculo CRM para parceiros](https://oraculocrm.com/)
 
-**Meus óculos já estão prontos?** · *Pausado*
+### <img src="ga-b-atlas-gestao-otica.png" alt="" width="38" align="middle">  Atlas Gestão Ótica
 
-Os clientes perguntavam várias vezes à ótica se já podiam buscar os óculos. No Atlas, o atendente copia o **link individual da ordem de serviço** e o envia ao cliente. Pelo portal, a pessoa vê a etapa registrada pela loja e sabe quando ir buscar os óculos. Desenvolvi e mantive o Atlas, que também tem um módulo fiscal para gerenciar notas fiscais.
+Sistema de gestão para óticas com vendas, estoque, ordens de serviço, controle financeiro e módulo fiscal.
 
-[Como o cliente acompanha os óculos pelo portal](casos.md#atlas)
+Trabalhei no desenvolvimento e na manutenção do Atlas, incluindo o portal onde o cliente acompanha o pedido até a retirada dos óculos.
 
-### Oráculo CRM
+[Site do Atlas](https://atlasgestaootica.com/)
 
-![Uma mensagem, uma ligação e um horário no calendário.](assets/oraculo-voz.png)
+### <img src="ga-b-apolo-ops.png" alt="" width="39" align="middle">  Apolo Ops
 
-**Da primeira mensagem ao horário marcado** · *Em produção*
+Plataforma de gestão para agências de marketing. Organiza os dados dos clientes, as reuniões, o financeiro e as campanhas no Meta Ads.
 
-Algumas mensagens às óticas ficavam sem resposta no WhatsApp. Se alguém pergunta por um horário, a IA pode **consultar a agenda do CRM e registrar a reserva**, mesmo fora do expediente. Trabalhei nas automações com n8n e nas integrações. Nas ligações, ajustei o ritmo e a entonação da voz para dar tempo à pessoa de responder.
+Criei a primeira versão da plataforma.
 
-[Por que a pausa importa numa ligação](casos.md#oraculo-crm)
+[Apolo Ops · acesso com login](https://apoloops.com/)
 
-### Apolo Ops
+### <img src="ga-b-galact-studio.png" alt="" width="60" align="middle">  Galact Studio
 
-![Uma planilha ligada a uma pasta de cliente e a uma campanha.](assets/apolo-agencia.png)
+Editor de vídeo para criadores de conteúdo. O assistente de IA recebe pedidos de edição por conversa. A prévia e a linha do tempo permitem revisar o resultado.
 
-**A planilha que deu origem ao Apolo** · *Uso interno*
+Contribuo com a manutenção e faço melhorias pontuais no editor.
 
-Quando cheguei a uma agência de marketing, a equipe usava uma planilha para cadastrar empresas e anotar informações de clientes. Criei a **primeira versão do Apolo Ops** para automatizar essa rotina. Hoje, se uma campanha no Meta Ads gera poucas conversas, a equipe consegue comparar gastos e resultados por anúncio e rever a mensagem de cada peça antes de mudar o orçamento.
+*Em desenvolvimento* · [Site do Galact Studio](https://galactstudio.com/)
 
-[O que a equipe confere antes de rever o orçamento](casos.md#apolo-ops)
+## Como trabalho
 
-### Galact Studio
+Transformo o que o cliente precisa em requisitos que a equipe consegue testar. Desenvolvo aplicações web com **JavaScript e Node.js**, integro serviços por **APIs** e uso **n8n** e **IA conversacional** para automatizar o atendimento.
 
-![Quadro selecionado e faixa de áudio na linha do tempo do editor de vídeo.](assets/galact-video.png)
-
-**Editar um vídeo por conversa** · *Em desenvolvimento*
-
-**“Encurte a abertura e insira um título.”** No Galact, quem edita pode descrever a mudança a um assistente de IA conectado ao editor. Em testes, foi possível conferir a prévia e pedir ajustes pelo chat antes de exportar. Contribuo com a manutenção e faço melhorias pontuais no editor.
-
-[Como conferir o resultado de uma edição pedida pelo chat](casos.md#galact-studio)
-
-## Como trabalho com a equipe
-
-**Requisitos.** Transformo a rotina em situações que a equipe consegue testar. No atendimento de uma ótica, por exemplo, tirar uma dúvida e marcar um horário são tarefas diferentes. Para a segunda, o sistema precisa consultar a agenda.
-
-**Desenvolvimento.** Trabalho com JavaScript, Node.js, HTML, CSS e bancos de dados. Defino quais dados precisam aparecer na tela, integro os serviços por APIs e uso n8n para automatizar etapas do processo.
-
-**IA e testes.** Uso Codex, Claude e Gemini para apoiar o desenvolvimento. Especifico o comportamento esperado, acompanho a implementação e percorro o fluxo como usuário. Quando encontro uma falha, reproduzo o caso, oriento a correção e repito o teste.
-
-Moro no Brasil e curso o bacharelado em Engenharia de Software na Estácio desde 2026.
-
-## English
-
-I’m a full-stack developer and tech lead based in Brazil. My case studies cover everyday tasks, from tracking an order for glasses to editing a video through chat.
-
-[Read my profile in English](README.en.md) · [Explore the four case studies](cases.md)
+Curso Engenharia de Software na Estácio.
 
 ## Contato
 
-[dev.gabrieldealmeida@gmail.com](mailto:dev.gabrieldealmeida@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabriel-de-almeida-castro-b5078b459/) · [GitHub](https://github.com/xArycBR)
+[LinkedIn](https://www.linkedin.com/in/gabriel-de-almeida-castro-b5078b459/) · [dev.gabrieldealmeida@gmail.com](mailto:dev.gabrieldealmeida@gmail.com)
