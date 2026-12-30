@@ -1,6 +1,4 @@
-# Gabriel de Almeida Castro
-
-**Desenvolvedor Full Stack** · Node.js, JavaScript, APIs, n8n e IA aplicada
+![Gabriel de Almeida Castro — Desenvolvedor Full Stack. Node.js, APIs, n8n e IA aplicada.](assets/header-pt.png)
 
 Sou desenvolvedor e líder técnico na **Impacto Relâmpago** desde outubro de 2025. Lidero a equipe de programação, participo das decisões de arquitetura e desenvolvo aplicações web, integrações e automações.
 
