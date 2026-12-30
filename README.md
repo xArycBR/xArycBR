@@ -1,47 +1,71 @@
-![Gabriel de Almeida Castro — Desenvolvedor Full Stack. Node.js, APIs, n8n e IA aplicada.](assets/header-pt.png)
+![Gabriel de Almeida Castro — Desenvolvedor Full Stack](assets/capa-pt.gif)
 
-Sou desenvolvedor e líder técnico na **Impacto Relâmpago** desde outubro de 2025. Lidero a equipe de programação, participo das decisões de arquitetura e desenvolvo aplicações web, integrações e automações.
+[English](README.en.md) · [Como trabalho](#como-trabalho-com-a-equipe) · [Casos completos](casos.md) · [E-mail](mailto:dev.gabrieldealmeida@gmail.com)
 
-## Projetos na Impacto Relâmpago
+Sou **Gabriel de Almeida Castro**, desenvolvedor full stack e líder técnico. Crio sistemas para simplificar o atendimento e a gestão de empresas.
 
-**Oráculo CRM · Em produção**  
-Dei continuidade aos fluxos em n8n criados por outro desenvolvedor. Alterei automações e integrações do CRM, que atende por WhatsApp e telefone. Na integração de voz, trabalhei o ritmo e a entonação das respostas para que a IA soasse mais natural nas ligações.
+Antes de escolher a tecnologia, observo a rotina. Onde a pessoa digita a mesma informação de novo? Onde fica esperando uma resposta? Quando precisa sair de uma ferramenta para terminar a tarefa em outra?
 
-**Atlas Gestão Ótica · Pausado**  
-Desenvolvi e mantive um sistema que reúne as rotinas administrativas e operacionais de óticas.
+Levo essas perguntas para a equipe. Definimos o que automatizar, quais serviços precisam trocar dados e em que momento a pessoa deve poder conferir ou corrigir uma informação.
 
-**Galact Studio · Em desenvolvimento**  
-Entrei depois do início do projeto. Faço manutenção e implemento melhorias na plataforma de criação e edição de vídeos com IA.
+## Projetos desenvolvidos para a Impacto Relâmpago
 
-**Apolo Ops · Interno**  
-Iniciei o desenvolvimento da plataforma interna. Outro desenvolvedor da equipe deu continuidade ao trabalho.
+### Atlas Gestão Ótica
 
-## Como trabalho
+![Óculos, ordem de serviço e calendário, referências ao acompanhamento do pedido.](assets/atlas-otica.png)
 
-Desenvolvo aplicações com **JavaScript, Node.js, HTML e CSS**, integro APIs, estruturo bancos de dados e automatizo processos com **n8n**. Ao usar Codex, Claude e Gemini, defino os requisitos, oriento a implementação, testo os resultados e acompanho as correções.
+**Meus óculos já estão prontos?** · *Pausado*
 
-Curso o bacharelado em Engenharia de Software na Estácio desde 2026.
+Os clientes perguntavam várias vezes à ótica se já podiam buscar os óculos. No Atlas, o atendente copia o **link individual da ordem de serviço** e o envia ao cliente. Pelo portal, a pessoa vê a etapa registrada pela loja e sabe quando ir buscar os óculos. Desenvolvi e mantive o Atlas, que também tem um módulo fiscal para gerenciar notas fiscais.
+
+[Como o cliente acompanha os óculos pelo portal](casos.md#atlas)
+
+### Oráculo CRM
+
+![Uma mensagem, uma ligação e um horário no calendário.](assets/oraculo-voz.png)
+
+**Da primeira mensagem ao horário marcado** · *Em produção*
+
+Algumas mensagens às óticas ficavam sem resposta no WhatsApp. Se alguém pergunta por um horário, a IA pode **consultar a agenda do CRM e registrar a reserva**, mesmo fora do expediente. Trabalhei nas automações com n8n e nas integrações. Nas ligações, ajustei o ritmo e a entonação da voz para dar tempo à pessoa de responder.
+
+[Por que a pausa importa numa ligação](casos.md#oraculo-crm)
+
+### Apolo Ops
+
+![Uma planilha ligada a uma pasta de cliente e a uma campanha.](assets/apolo-agencia.png)
+
+**A planilha que deu origem ao Apolo** · *Uso interno*
+
+Quando cheguei a uma agência de marketing, a equipe usava uma planilha para cadastrar empresas e anotar informações de clientes. Criei a **primeira versão do Apolo Ops** para automatizar essa rotina. Hoje, se uma campanha no Meta Ads gera poucas conversas, a equipe consegue comparar gastos e resultados por anúncio e rever a mensagem de cada peça antes de mudar o orçamento.
+
+[O que a equipe confere antes de rever o orçamento](casos.md#apolo-ops)
+
+### Galact Studio
+
+![Quadro selecionado e faixa de áudio na linha do tempo do editor de vídeo.](assets/galact-video.png)
+
+**Editar um vídeo por conversa** · *Em desenvolvimento*
+
+**“Encurte a abertura e insira um título.”** No Galact, quem edita pode descrever a mudança a um assistente de IA conectado ao editor. Em testes, foi possível conferir a prévia e pedir ajustes pelo chat antes de exportar. Contribuo com a manutenção e faço melhorias pontuais no editor.
+
+[Como conferir o resultado de uma edição pedida pelo chat](casos.md#galact-studio)
+
+## Como trabalho com a equipe
+
+**Requisitos.** Transformo a rotina em situações que a equipe consegue testar. No atendimento de uma ótica, por exemplo, tirar uma dúvida e marcar um horário são tarefas diferentes. Para a segunda, o sistema precisa consultar a agenda.
+
+**Desenvolvimento.** Trabalho com JavaScript, Node.js, HTML, CSS e bancos de dados. Defino quais dados precisam aparecer na tela, integro os serviços por APIs e uso n8n para automatizar etapas do processo.
+
+**IA e testes.** Uso Codex, Claude e Gemini para apoiar o desenvolvimento. Especifico o comportamento esperado, acompanho a implementação e percorro o fluxo como usuário. Quando encontro uma falha, reproduzo o caso, oriento a correção e repito o teste.
+
+Moro no Brasil e curso o bacharelado em Engenharia de Software na Estácio desde 2026.
+
+## English
+
+I’m a full-stack developer and tech lead based in Brazil. My case studies cover everyday tasks, from tracking an order for glasses to editing a video through chat.
+
+[Read my profile in English](README.en.md) · [Explore the four case studies](cases.md)
+
+## Contato
 
 [dev.gabrieldealmeida@gmail.com](mailto:dev.gabrieldealmeida@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabriel-de-almeida-castro-b5078b459/) · [GitHub](https://github.com/xArycBR)
-
----
-
-<details>
-<summary><strong>English · Full Stack Developer</strong></summary>
-
-I’m a full-stack developer and tech lead based in Brazil. I’ve worked at **Impacto Relâmpago** since October 2025, leading the development team, contributing to architecture decisions and building web applications, integrations and automations.
-
-### Projects at Impacto Relâmpago
-
-- **Oráculo CRM · In production** — I extended n8n workflows created by another developer and updated integrations for WhatsApp and phone support. I worked on pacing and intonation to make the AI voice sound more natural on calls.
-- **Atlas Gestão Ótica · On hold** — I built and maintained a web application for the daily operations and administration of optical stores.
-- **Galact Studio · In development** — I joined an existing project and now maintain and improve an AI video creation and editing platform.
-- **Apolo Ops · Internal** — I started development of the platform before another team member took over.
-
-I work with **JavaScript, Node.js, HTML, CSS, APIs, databases and n8n**. When using Codex, Claude or Gemini, I define requirements, guide the implementation, test features and verify fixes.
-
-I’ve been pursuing a bachelor’s degree in Software Engineering at Estácio since 2026.
-
-[Get in touch](mailto:dev.gabrieldealmeida@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabriel-de-almeida-castro-b5078b459/) · [GitHub](https://github.com/xArycBR)
-
-</details>
